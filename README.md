@@ -1,5 +1,9 @@
 # Pardhiv Sesha Sai — Portfolio
 
+[![Live Website](https://img.shields.io/badge/Live_Website-pardhiv--sesha--sai.onrender.com-dc6b38?style=for-the-badge)](https://pardhiv-sesha-sai.onrender.com)
+
+**[Launch Live Website →](https://pardhiv-sesha-sai.onrender.com)**
+
 Personal portfolio for **Pardhiv Sesha Sai**, highlighting AI/ML systems engineering, scientific computing, structural bioinformatics research, and full-stack 3D web engineering.
 
 ## Featured Works
